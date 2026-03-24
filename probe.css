@@ -1,0 +1,157 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0d0d0d;
+  color: white;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: #111;
+}
+
+.logo {
+  color: #ff6a00;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #aaa;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ff6a00;
+}
+
+/* BUTTONS */
+.btn {
+  background: #ff6a00;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff8533;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #aaa;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  border-color: #ff6a00;
+  color: #ff6a00;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 50px;
+  margin: 10px 0;
+}
+
+.hero-text span {
+  color: #ff6a00;
+}
+
+.hero-text p {
+  color: #aaa;
+  margin-bottom: 10px;
+}
+
+/* STATS */
+.stats {
+  margin-top: 40px;
+  display: flex;
+  gap: 20px;
+}
+
+.stat-box {
+  background: #1a1a1a;
+  padding: 15px 25px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.stat-box h3 {
+  color: #ff6a00;
+}
+
+/* IMAGE */
+.hero-img {
+  position: relative;
+}
+
+.circle {
+  width: 350px;
+  height: 350px;
+  background: #1a1a1a;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hero-img img {
+  width: 300px;
+  position: relative;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-img {
+    margin-top: 40px;
+  }
+
+  .stats {
+    justify-content: center;
+  }
+}
